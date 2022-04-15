@@ -1,8 +1,6 @@
-## GSI Collection
-
 > *Version: 0.1-hotfix*	*4/15/2022*	*@lelenext*
 
-#### List
+## List
 
 | Maintainer   | ROM                | Download                                                     | Contact                                     |
 | ------------ | ------------------ | ------------------------------------------------------------ | ------------------------------------------- |
@@ -18,7 +16,7 @@
 | ponces       | Treble Build PE    | [GitHub](https://github.com/ponces/treble_build_pe/releases) | [Telegram](https://t.me/pixelexperiencegsi) |
 | Haridhayal   | ProtonAOSP Phh GSI | [GitHub](https://github.com/haridhayal11/treble_proton_aosp/wiki/ProtonAOSP-Phh-GSI) | [Telegram](https://t.me/+HaJyLljCORQwODM9)  |
 
-#### Android 12.1 / Android 12 L
+## Android 12.1 / Android 12 L
 
 > v410 - v???	API 32
 
@@ -33,7 +31,7 @@
 | Haridhayal   | ProtonAOSP       | [20220315](https://builds.haridhayal.workers.dev/ProtonAOSP/) | [Telegram](https://t.me/+HaJyLljCORQwODM9)  |
 | Cornelio     | SuperiorOS       | [v412](http://xiaomemeindex.com/treble/?dir=Superior/12L/20220410) | [Telegram](https://t.me/elranchodecornelio) |
 
-#### Android 12
+## Android 12
 
 > v400.a - v402	API 31
 
@@ -47,7 +45,7 @@
 | AndyCGYan  | Lineage    | [19.0](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/History/) |                                             |
 | Nazim      | SuperiorOS | [v400.h](https://sourceforge.net/projects/gsi-projects/files/v400.h/SuperiorOS-12/) | [Telegram](https://t.me/naz_dev)            |
 
-#### Android 11
+## Android 11
 
 > v300.a - v313	API 30
 
