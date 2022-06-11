@@ -1,4 +1,4 @@
-> *Version: 0.2*	*June 8, 2022*
+> *Version: 0.2.1*	*June 11, 2022*
 
 ## PHH GSI
 
@@ -46,6 +46,7 @@
 | eremitein    | Bless 11       | [v306](https://sourceforge.net/projects/treblerom/files/BLESS11/) | [GitHub Wiki](https://github.com/eremitein/treble-patches/wiki/BLESS11-Project) |
 | eremitein    | CAOS 11        | [v316](https://sourceforge.net/projects/treblerom/files/CAOS11/2022.03.21/) | [GitHub Wiki](https://github.com/eremitein/treble-patches/wiki/CAOS11-Project) |
 | eremitein    | crDRom 11      | [v316](https://sourceforge.net/projects/treblerom/files/crDRom11/2022.03.30/) | [GitHub Wiki](https://github.com/eremitein/treble-patches/wiki/crDRom11-Project) |
+| Mohan C M    | dotOS          | [20211015](https://www.droidontime.com/devices/arm64)        |                                                              |
 | xiaoleGun    | exTHmUI        | [11](https://pan.xiaolegun.cn/GSI/Phh-Treble/exTHmUI/Android-11) |                                                              |
 | AndyYan      | Lineage OS     | [18.x](https://sourceforge.net/projects/andyyan-gsi/files/lineage-18.x/) |                                                              |
 | eremitein    | LiR            | [v316](https://sourceforge.net/projects/treblerom/files/LiR/2022.03.25/) | [GitHub Wiki](https://github.com/eremitein/treble-patches/wiki/LiR-Project) |
